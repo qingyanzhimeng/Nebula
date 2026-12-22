@@ -1,0 +1,6 @@
+add_subdirectory(base)
+add_subdirectory(im)
+add_subdirectory(net)
+add_subdirectory(protocol)
+add_subdirectory(rpc)
+add_subdirectory(storage)
